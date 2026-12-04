@@ -2,7 +2,7 @@
     {
         "date_scraping": "03/12/2026 @ 16:03",
         "date_scraping1": "03/12/2026 @ 16:03",
-        "date": "03/12/2026",
+        "date": "04/12/2026",
         "heure": "16:00",
         "recompense": "Crédits gratuits",
         "lienurl": "https://bingo-app-dsa.playtika.com/bingo2-v2-bingoblitz/incentive/?incentive=366261b1fae4711a1da7ddd43b3fded77f586086bf756481cee77adb5b6ec122",
@@ -11,7 +11,7 @@
     {
         "date_scraping": "03/12/2026 @ 16:03",
         "date_scraping1": "03/12/2026 @ 16:03",
-        "date": "03/12/2026",
+        "date": "04/12/2026",
         "heure": "16:00",
         "recompense": "Crédits gratuits",
         "lienurl": "https://bingo-app-dsa.playtika.com/bingo2-v2-bingoblitz/incentive/?incentive=8186ab84ba887081a27a94f450b32de24b4d0c4964cbe5be42a7b3fa04cfb8db",
@@ -87,33 +87,6 @@
         "heure": "16:00",
         "recompense": "Crédits gratuits",
         "lienurl": "https://bingo-app-dsa.playtika.com/bingo2-v2-bingoblitz/incentive/?incentive=a0c85ee2c3f0739a8ba0c21fbe499eaf6e4823cf474ef0cf4951dd41bf81616d",
-        "badge": ""
-    },
-    {
-        "date_scraping": "29/11/2026 @ 17:03",
-        "date_scraping1": "29/11/2026 @ 17:03",
-        "date": "29/11/2026",
-        "heure": "16:00",
-        "recompense": "Crédits gratuits",
-        "lienurl": "https://bingo-app-dsa.playtika.com/bingo2-v2-bingoblitz/incentive/?incentive=b70302ade30f2645eaf33c4646a871e841e2b28448dff56ef670a295d7dff3bc",
-        "badge": ""
-    },
-    {
-        "date_scraping": "29/11/2026 @ 16:03",
-        "date_scraping1": "29/11/2026 @ 16:03",
-        "date": "29/11/2026",
-        "heure": "16:00",
-        "recompense": "Crédits gratuits",
-        "lienurl": "https://bingo-app-dsa.playtika.com/bingo2-v2-bingoblitz/incentive/?incentive=c6e83050eec6dcd599c27eddd8962496b6a2c6dc6ca6d0858004cbb639661c88",
-        "badge": ""
-    },
-    {
-        "date_scraping": "29/11/2026 @ 16:03",
-        "date_scraping1": "29/11/2026 @ 16:03",
-        "date": "29/11/2026",
-        "heure": "16:00",
-        "recompense": "Crédits gratuits",
-        "lienurl": "https://bingo-app-dsa.playtika.com/bingo2-v2-bingoblitz/incentive/?asset=inbox.PopupGiftCenter&incentive=3fc89de3f792f71ff1e035058377afcf23c962d98f03b42fe96d96bf6738c4ed",
         "badge": ""
     }
 ]
