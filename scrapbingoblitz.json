@@ -2,16 +2,16 @@
     {
         "date_scraping": "01/01/2027 @ 18:03",
         "date_scraping1": "01/01/2027 @ 18:03",
-        "date": "01/01/2027",
+        "date": "02/01/2027",
         "heure": "18:05",
         "recompense": "Crédits gratuits",
         "lienurl": "https://bingo-app-dsa.playtika.com/bingo2-v2-bingoblitz/incentive/?incentive=1a625aaf1c6f25e2e44ed49e16f5fafe0f712d8a5272188b5d14dd549443df58",
-        "badge": "NEW"
+        "badge": ""
     },
     {
         "date_scraping": "01/01/2027 @ 17:03",
         "date_scraping1": "01/01/2027 @ 17:03",
-        "date": "01/01/2027",
+        "date": "02/01/2027",
         "heure": "17:05",
         "recompense": "Crédits gratuits",
         "lienurl": "https://bingo-app-dsa.playtika.com/bingo2-v2-bingoblitz/incentive/?incentive=c6970f606657a4ae888f3e64c79898888c9241084b23210de6c78ee67bafde1c",
@@ -20,7 +20,7 @@
     {
         "date_scraping": "01/01/2027 @ 17:03",
         "date_scraping1": "01/01/2027 @ 17:03",
-        "date": "01/01/2027",
+        "date": "02/01/2027",
         "heure": "17:05",
         "recompense": "Crédits gratuits",
         "lienurl": "https://bingo-app-dsa.playtika.com/bingo2-v2-bingoblitz/incentive/?incentive=f8c9e44a02a59eec22fb055b8c6ab848b83757aa01f77a738017236aa0df4e3e",
@@ -29,7 +29,7 @@
     {
         "date_scraping": "01/01/2027 @ 17:03",
         "date_scraping1": "01/01/2027 @ 17:03",
-        "date": "01/01/2027",
+        "date": "02/01/2027",
         "heure": "17:05",
         "recompense": "Crédits gratuits",
         "lienurl": "https://bingo-app-dsa.playtika.com/bingo2-v2-bingoblitz/incentive/?incentive=e050421aef4b4e764038709b9d798a5e04d042e9c165b4a953c2f4f8b8388fe3",
@@ -78,42 +78,6 @@
         "heure": "17:05",
         "recompense": "Crédits gratuits",
         "lienurl": "https://bingo-app-dsa.playtika.com/bingo2-v2-bingoblitz/incentive/?incentive=9c81c5bc353abcf21d9300aa37d76e05149c75e856153706e081c7a19976b438",
-        "badge": ""
-    },
-    {
-        "date_scraping": "28/12/2026 @ 20:03",
-        "date_scraping1": "28/12/2026 @ 20:03",
-        "date": "28/12/2026",
-        "heure": "20:05",
-        "recompense": "Crédits gratuits",
-        "lienurl": "https://bingo-app-dsa.playtika.com/bingo2-v2-bingoblitz/incentive/?incentive=7d5a0f8de9aaef64913704596ac0bea1d16d77f5eea8f6b7e2247800a8f5a98a",
-        "badge": ""
-    },
-    {
-        "date_scraping": "28/12/2026 @ 20:03",
-        "date_scraping1": "28/12/2026 @ 20:03",
-        "date": "28/12/2026",
-        "heure": "20:05",
-        "recompense": "Crédits gratuits",
-        "lienurl": "https://bingo-app-dsa.playtika.com/bingo2-v2-bingoblitz/incentive/?incentive=eb7423bdcf1f4c61bec6585a2c41278ca04df2eea141d9867cd3ea9a43ed7f80",
-        "badge": ""
-    },
-    {
-        "date_scraping": "28/12/2026 @ 16:03",
-        "date_scraping1": "28/12/2026 @ 16:03",
-        "date": "28/12/2026",
-        "heure": "16:05",
-        "recompense": "Crédits gratuits",
-        "lienurl": "https://bingo-app-dsa.playtika.com/bingo2-v2-bingoblitz/incentive/?incentive=ebf7e4b3df808ee4b5a81f99f8b4e04500e55851efdd1994814565a6083e7474",
-        "badge": ""
-    },
-    {
-        "date_scraping": "28/12/2026 @ 16:03",
-        "date_scraping1": "28/12/2026 @ 16:03",
-        "date": "28/12/2026",
-        "heure": "16:05",
-        "recompense": "Crédits gratuits",
-        "lienurl": "https://bingo-app-dsa.playtika.com/bingo2-v2-bingoblitz/incentive/?incentive=ad7729397e331aab37bd1a6e7322a285576ea618f2375a80325992e56094d630",
         "badge": ""
     }
 ]
